@@ -113,7 +113,7 @@ streamlit run app.py
 
 The app is deployed on **Streamlit Community Cloud**.
 
-**Live App Link:** *(add your deployed link here)*
+**Live App Link:** (https://app-web-application-ml-classification-model-comparison-szlkse3.streamlit.app/)
 
 ---
 
